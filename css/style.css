@@ -1,0 +1,74 @@
+/* 
+// File: style.css
+// GUI Assignment 5: Creating a single line scrabble game
+// Matt Fox, UML CS, matthew_fox1@student.uml.edu
+// Date: December 15, 2025
+// Description: CSS for scrabble game*/
+
+body {
+  font-family: monospace;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+
+#board-row, #rack {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 30px;
+}
+
+.square {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #666;
+  text-align: center;
+  line-height: 50px;
+  font-size: 12px;
+  position: relative;
+}
+
+.normal {
+  background-color: #f5f5f5;
+}
+
+.dl {
+  background-color: #c8ebff; 
+}
+
+.dw {
+  background-color: #ffc3c3; 
+}
+
+.tile {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #444;
+  background-color: #f7f0d7;
+  position: relative;
+  text-align: center;
+  line-height: 45px;
+  font-weight: bold;
+  cursor: move;
+  font-size: 18px;
+}
+
+.tile > .value {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  font-size: 10px;
+}
+
+
+#buttons {
+  margin-top: 40px;
+}
+
+#score-area {
+  font-size: 18px;
+
+}

@@ -1,0 +1,54 @@
+<!-- 
+File: index.html
+GUI Assignment 5: Creating a single line Scrabble
+Matt Fox, UML CS, matthew_fox1@student.uml.edu
+Date: December 15, 2025
+Description: html for Scrabble -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HW5 Scrabble Line - Matt Fox</title>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <h1>One-Line Scrabble</h1>
+
+  <div id="instructions">
+  <h3>How to Play</h3>
+  <ul>
+    <li>Drag tiles from the rack onto the board to form a word.</li>
+    <li>The first tile can be placed anywhere on the board.</li>
+    <li>Click “Score Word” to score your word.</li>
+    <li>Click “New Game” to restart.</li>
+  </ul>
+  </div>
+
+
+  <h2>Board</h2>
+  <div id="board-row">
+  </div>
+
+  <h2>Rack</h2>
+  <div id="rack">
+  </div>
+
+  <div id="buttons">
+    <button id="play-word-btn">Score Word</button>
+    <button id="new-game-btn">New Game</button>
+  </div>
+
+  <div id="score-area">
+    Total Score: <span id="total-score">0</span>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
